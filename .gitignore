@@ -1,0 +1,9 @@
+/data/
+/predictions/
+/predictions_focal700/
+/results/
+/schedules/logs/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
